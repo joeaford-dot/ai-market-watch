@@ -1,0 +1,105 @@
+# ── AI Market Watch settings ────────────────────────────────────────────
+# Edit this file to change what gets watched. Changes apply on the next run.
+
+# Your positions / stocks you'd add to. Buy-zone alerts are sent for these.
+watchlist:
+  - NVDA
+  - MSFT
+  - GOOGL
+  - META
+  - AMZN
+  - AMD
+  - AVGO
+  - TSM
+  - PLTR
+  - ARM
+  - ORCL
+  - SMCI
+  - VST
+  - NBIS
+
+# Broad market gauges used for the "general trend" read.
+market:
+  SPY: S&P 500
+  QQQ: Nasdaq 100
+  SMH: Semiconductors
+
+# Index futures trade ~23h/day — used for the overnight read when stocks aren't trading.
+futures:
+  ES=F: S&P 500 futures
+  NQ=F: Nasdaq 100 futures
+
+# Pre-market (4:00-9:30 ET), after-hours (16:00-20:00 ET) and overnight handling.
+extended_hours:
+  move_alert_pct: 3.0        # push when a stock moves this much pre-market/after-hours (again at 6%, 9%...)
+  futures_alert_pct: 1.0     # push when index futures move this much overnight
+  max_penalty: 2.5           # most a gap-down can lower the 0-10 rating
+  max_boost: 1.0             # most a gap-up can raise it (gap-ups also mean a worse entry price)
+
+# Extra news searches (Google News) on top of per-ticker news.
+news_queries:
+  - AI stocks
+  - AI chips export controls
+  - data center capex AI
+  - OpenAI
+  - AI regulation
+  - Federal Reserve rates stocks
+  - Anthropic
+  - Anthropic IPO
+  - Vistra nuclear data center
+
+# Company names → tickers, so headlines that say "Nvidia" get tagged NVDA.
+aliases:
+  NVDA: [nvidia, jensen huang]
+  MSFT: [microsoft, azure]
+  GOOGL: [google, alphabet, gemini, waymo]
+  META: [meta platforms, facebook, zuckerberg]
+  AMZN: [amazon, aws]
+  AMD: [amd, advanced micro devices, lisa su]
+  AVGO: [broadcom]
+  TSM: [tsmc, taiwan semiconductor]
+  PLTR: [palantir]
+  ARM: [arm holdings]
+  ORCL: [oracle]
+  SMCI: [super micro, supermicro]
+  VST: [vistra]
+  NBIS: [nebius]
+  # Anthropic is private (no ticker yet), so it's tracked as news only.
+  ANTHROPIC: [anthropic, claude ai]
+
+signals:
+  ma_touch_pct: 2.0          # price within this % of the 20/50-day MA counts as a "pullback to the MA"
+  near_level_pct: 2.0        # within this % of support/resistance counts as "at the level"
+  breakout_volume_mult: 1.5  # breakout needs volume >= this × 20-day average
+  pivot_window: 5            # bars on each side to define a swing high/low
+  lookback_days: 180         # history used to find support/resistance
+
+# How much recent news for a stock moves its buy rating.
+news_weighting:
+  max_score_change: 3.0      # news can raise/lower the 0-10 rating by at most this much
+  half_life_hours: 12        # older headlines count for less (half weight every 12h)
+
+# Short-term SELL / TRIM alerts. These need a news trigger (serious bad news, or
+# "sell the news" after a big run); price action decides how strong the call is.
+sell_signals:
+  news_window_hours: 24      # how recent the triggering news must be
+  min_impact: 6              # headline impact (1-10) needed to count as a trigger
+  confirm_drop_pct: 3.0      # a drop this big (today or pre/after-hours) confirms the news
+  run_up_pct: 10             # 5-day gain that makes "sell the news" possible
+  trim_points: 4             # score needed for "Consider trimming"
+  sell_points: 6             # score needed for "Sell / reduce"
+
+# Self-review: every call is graded 1/3/5/10 trading days later and each signal
+# type is re-weighted daily by how often it was right over 5 days.
+learning:
+  min_samples: 8             # graded calls needed before a signal type is judged
+  speed: 0.3                 # how fast weights move toward what the record says (0-1)
+  min_weight: 0.25
+  max_weight: 1.75
+  mute_below: 0.5            # stop pushing a signal type whose weight falls below this
+  unmute_at: 0.65            # ...and start again once it recovers to this
+
+notifications:
+  news_min_impact: 6         # 1-10; only headlines at or above this score get pushed
+  max_per_run: 8             # extra alerts are rolled into one summary push
+  quiet_signal_types: []     # e.g. [NEAR_RESISTANCE] to stop those pushes

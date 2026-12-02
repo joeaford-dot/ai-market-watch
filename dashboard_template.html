@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AI Watch">
+<meta name="theme-color" content="#0b0f14">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>AI Market Watch</title>
+<style>
+  :root{
+    --bg:#0b0f14;--card:#131a22;--line:#1f2a36;--text:#e6edf3;--mute:#8b98a5;
+    --up:#2fbf71;--down:#ef5350;--warn:#f0b429;--accent:#58a6ff;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f5f7fa;--card:#fff;--line:#e3e8ee;--text:#111820;--mute:#5b6875;--up:#14894b;--down:#c62828;--warn:#a86b00;--accent:#1f6feb}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+       padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);-webkit-font-smoothing:antialiased}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 16px 8px;border-bottom:1px solid var(--line)}
+  h1{font-size:20px;margin:0 0 2px}
+  .sub{color:var(--mute);font-size:12px}
+  nav{display:flex;gap:6px;margin-top:10px}
+  nav button{flex:1;min-width:0;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:8px 0;font:600 13px inherit;font-family:inherit}
+  nav button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  main{padding:12px 12px 40px;max-width:760px;margin:0 auto}
+  section{display:none} section.on{display:block}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+  .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .tk{font-weight:700;font-size:17px}
+  .px{font-variant-numeric:tabular-nums;font-weight:600}
+  .up{color:var(--up)} .down{color:var(--down)} .warn{color:var(--warn)} .mute{color:var(--mute)}
+  .pill{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 10px;margin-top:8px;font-size:12px}
+  .grid b{display:block;font-size:13px;color:var(--text);font-variant-numeric:tabular-nums}
+  .grid span{color:var(--mute)}
+  .sig{margin-top:8px;font-size:13px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--line) 55%,transparent)}
+  .sig.buy{border-left:3px solid var(--up)} .sig.sell{border-left:3px solid var(--down);font-weight:600} .sig.warn{border-left:3px solid var(--down)} .sig.info{border-left:3px solid var(--warn)}
+  .pulse{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .pulse .card{margin:0;text-align:center;padding:10px 6px}
+  .big{font-size:22px;font-weight:800;margin:4px 0 10px}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 4px 8px}
+  a.news{display:block;color:inherit;text-decoration:none}
+  .nt{font-weight:600;font-size:14px}
+  .meter{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}
+  .meter i{display:block;height:100%}
+  svg.spark{width:100%;height:46px;margin-top:8px;display:block}
+  .empty{color:var(--mute);text-align:center;padding:24px}
+  .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  .tiles .card{margin:0}
+  .tile-v{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+  .tile-l{font-size:12px;color:var(--mute)}
+  .legend{display:flex;gap:14px;font-size:12px;color:var(--mute);margin:2px 0 6px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .hbar{display:grid;grid-template-columns:1fr 120px 44px;align-items:center;gap:8px;font-size:12px;padding:5px 0}
+  .hbar .track{position:relative;height:10px;background:var(--line);border-radius:5px}
+  .hbar .fill{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
+  .hbar .mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mute)}
+  .fb{display:flex;gap:8px;font-size:13px;padding:7px 0;border-bottom:1px solid var(--line)}
+  .fb:last-child{border-bottom:0}
+  table.calls{width:100%;border-collapse:collapse;font-size:12px}
+  table.calls td,table.calls th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+  table.calls th{color:var(--mute);font-weight:600}
+  table.calls td.n{text-align:right;font-variant-numeric:tabular-nums}
+  #tip{position:fixed;pointer-events:none;background:var(--text);color:var(--bg);font-size:12px;padding:6px 8px;border-radius:8px;display:none;z-index:20;max-width:240px}
+  .disc{color:var(--mute);font-size:11px;text-align:center;margin-top:24px}
+</style>
+</head>
+<body>
+<header>
+  <h1>AI Market Watch</h1>
+  <div class="sub" id="upd"></div>
+  <nav>
+    <button data-t="setups" class="on">Setups</button>
+    <button data-t="news">AI News</button>
+    <button data-t="all">Watchlist</button>
+    <button data-t="review">Record</button>
+  </nav>
+</header>
+<div id="tip"></div>
+<main>
+  <section id="setups" class="on"></section>
+  <section id="news"></section>
+  <section id="all"></section>
+  <section id="review"></section>
+  <div class="disc">Ratings combine 20/50-day MAs, RSI, support/resistance, pre-market/after-hours moves and the last 48h of news for each stock. Sell/trim calls need a news trigger plus price confirmation. Overnight (8pm–4am ET) uses index futures. Not financial advice.</div>
+</main>
+<script>
+const DATA = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sgn = v => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+const cls = v => v > 0 ? "up" : v < 0 ? "down" : "mute";
+const ratingCls = r => ({"Buy zone":"up","Watch":"warn","Wait":"mute","Avoid":"down"}[r] || "mute");
+const stateCls = s => ({"Bullish":"up","Mixed":"warn","Weak":"warn","Bearish":"down"}[s] || "mute");
+const ago = ts => { const m = Math.round((Date.now()/1000 - ts)/60); return m < 60 ? m+"m ago" : m < 1440 ? Math.round(m/60)+"h ago" : Math.round(m/1440)+"d ago"; };
+
+function spark(s){
+  const all = [...s.spark, ...s.sma20_spark, ...s.sma50_spark].filter(v => v != null);
+  const lo = Math.min(...all), hi = Math.max(...all), n = s.spark.length, W = 300, H = 46;
+  const pts = arr => arr.map((v,i) => v == null ? null : `${(i/(n-1)*W).toFixed(1)},${(H-2-(v-lo)/(hi-lo||1)*(H-4)).toFixed(1)}`).filter(Boolean).join(" ");
+  const y = v => (H-2-(v-lo)/(hi-lo||1)*(H-4)).toFixed(1);
+  const lvl = (v,c) => v != null && v >= lo && v <= hi ? `<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="${c}" stroke-dasharray="3 3" stroke-width="1" opacity=".7"/>` : "";
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+    ${lvl(s.resistance,"var(--down)")}${lvl(s.support,"var(--up)")}
+    <polyline points="${pts(s.sma50_spark)}" fill="none" stroke="var(--warn)" stroke-width="1.2" opacity=".8"/>
+    <polyline points="${pts(s.sma20_spark)}" fill="none" stroke="var(--accent)" stroke-width="1.2" opacity=".8"/>
+    <polyline points="${pts(s.spark)}" fill="none" stroke="var(--text)" stroke-width="1.8"/></svg>`;
+}
+
+function stockCard(s, showSpark){
+  return `<div class="card">
+    <div class="row"><div><span class="tk">${esc(s.ticker)}</span>
+      <span class="px" style="margin-left:8px">$${s.close.toFixed(2)}</span>
+      <span class="${cls(s.chg_pct)}" style="font-size:13px;margin-left:4px">${sgn(s.chg_pct)}</span>
+      ${s.ext ? `<div style="font-size:12px;margin-top:2px">🌙 <span class="mute">${esc(s.ext.label)}</span>
+        <b class="px">$${s.ext.price.toFixed(2)}</b> <b class="${cls(s.ext.move_pct)}">${sgn(s.ext.move_pct)}</b></div>` : ""}</div>
+      <span>${s.sell && s.sell.level !== "Hold" ? `<span class="pill ${s.sell.level === "Sell / reduce" ? "down" : "warn"}" style="margin-right:4px">${s.sell.level === "Sell / reduce" ? "SELL" : s.sell.level === "Consider trimming" ? "TRIM" : "WATCH"}</span>` : ""}<span class="pill ${ratingCls(s.rating)}">${esc(s.rating)} · ${s.score}</span></span></div>
+    ${showSpark ? spark(s) : ""}
+    <div class="grid">
+      <div><span>vs 20-day</span><b class="${cls(s.vs20)}">${sgn(s.vs20)}</b></div>
+      <div><span>vs 50-day</span><b class="${cls(s.vs50)}">${sgn(s.vs50)}</b></div>
+      <div><span>Trend</span><b>${esc(s.trend)}</b></div>
+      <div><span>Support</span><b class="up">${s.support ? "$"+s.support.toFixed(2) : "—"}</b></div>
+      <div><span>Resistance</span><b class="down">${s.resistance ? "$"+s.resistance.toFixed(2) : "—"}</b></div>
+      <div><span>RSI · Vol</span><b>${s.rsi.toFixed(0)} · ${s.vol_ratio.toFixed(1)}×</b></div>
+    </div>
+    ${sellBox(s)}
+    ${newsBox(s)}
+    ${s.signals.map(g => `<div class="sig ${g.side}">${esc(g.text)}</div>`).join("")}
+  </div>`;
+}
+
+function sellBox(s){
+  const x = s.sell; if (!x || x.level === "Hold") return "";
+  const hard = x.level === "Sell / reduce", mid = x.level === "Consider trimming";
+  const col = hard ? "var(--down)" : mid ? "var(--warn)" : "var(--mute)";
+  return `<div class="sig" style="border-left:3px solid ${col};background:color-mix(in srgb, ${col} 14%, transparent)">
+    <div style="font-weight:800;color:${col}">${hard ? "🔻" : mid ? "✂️" : "👀"} ${esc(x.level)}</div>
+    <ul style="margin:4px 0 0;padding-left:18px;font-size:12px">${x.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+    ${x.headline ? `<a href="${esc(x.headline.url)}" target="_blank" rel="noopener" style="color:inherit;font-size:12px;display:block;margin-top:4px">📰 ${esc(x.headline.title)}</a>` : ""}</div>`;
+}
+
+function newsBox(s){
+  const n = s.news; if (!n) return "";
+  const c = n.risk ? "down" : ({"Bullish":"up","Bearish":"down","Mixed":"warn"}[n.mood] || "mute");
+  const adj = n.adj ? ` · <b class="${n.adj > 0 ? "up" : "down"}">${n.adj > 0 ? "+" : ""}${n.adj} to rating</b>` : "";
+  const head = n.top ? `<a href="${esc(n.top.url)}" target="_blank" rel="noopener" style="color:inherit;display:block;margin-top:4px">${esc(n.top.title)}</a>` : "";
+  return `<div class="sig ${n.risk || n.mood === "Bearish" ? "warn" : n.mood === "Bullish" ? "buy" : ""}" style="font-size:12px">
+    <span class="${c}" style="font-weight:700">📰 News: ${n.risk ? "Caution" : esc(n.mood)}</span>
+    <span class="mute"> · ${n.bull} bullish / ${n.bear} bearish (48h)</span>${adj}
+    <span class="mute" style="display:block;margin-top:2px">Chart ${s.chart_score}${s.ext_adj ? ` · ${esc(s.ext.label)} ${s.ext_adj > 0 ? "+" : ""}${s.ext_adj}` : ""} · News ${n.adj >= 0 ? "+" : ""}${n.adj} → <b>${s.score}</b></span>${head}</div>`;
+}
+
+function render(){
+  if (!DATA){ $("#setups").innerHTML = '<div class="empty">No data yet — run monitor.py.</div>'; return; }
+  $("#upd").textContent = "Updated " + new Date(DATA.updated).toLocaleString([], {weekday:"short",hour:"numeric",minute:"2-digit"}) + (DATA.session ? " · US market: " + DATA.session : "");
+
+  const p = DATA.pulse;
+  let h = `<h2>Market trend</h2><div class="big ${stateCls(p.overall)}">${esc(p.overall)}</div><div class="pulse">` +
+    p.gauges.map(g => `<div class="card"><div class="tk" style="font-size:14px">${esc(g.ticker)}</div>
+      <div class="mute" style="font-size:11px">${esc(g.name)}</div>
+      <div class="${cls(g.chg_pct)}" style="font-weight:700;margin-top:4px">${sgn(g.chg_pct)}</div>
+      ${g.ext ? `<div style="font-size:11px;margin-top:4px">🌙 <span class="${cls(g.ext.move_pct)}">${sgn(g.ext.move_pct)}</span></div>` : ""}
+      <div class="pill ${stateCls(g.state)}" style="margin-top:6px">${esc(g.state)}</div></div>`).join("") + `</div>`;
+  const f = p.futures;
+  if (f && f.rows.length) h += `<h2>Overnight futures · ${esc(f.label)}</h2><div class="pulse" style="grid-template-columns:repeat(${f.rows.length},1fr)">` +
+    f.rows.map(r => `<div class="card"><div class="mute" style="font-size:11px">${esc(r.name)}</div>
+      <div class="px" style="margin-top:4px">${r.price.toLocaleString()}</div>
+      <div class="${cls(r.chg_pct)}" style="font-weight:700">${sgn(r.chg_pct)}</div></div>`).join("") + `</div>`;
+  const movers = DATA.stocks.filter(s => s.ext && Math.abs(s.ext.move_pct) >= 2).sort((a,b) => Math.abs(b.ext.move_pct) - Math.abs(a.ext.move_pct));
+  if (movers.length) h += `<h2>Pre-market / after-hours movers</h2><div class="card">` + movers.map(s =>
+    `<div class="row" style="padding:4px 0"><span class="tk" style="font-size:14px">${esc(s.ticker)}</span>
+     <span class="mute" style="font-size:12px">${esc(s.ext.label)} · $${s.ext.price.toFixed(2)}</span>
+     <b class="${cls(s.ext.move_pct)}">${sgn(s.ext.move_pct)}</b></div>`).join("") + `</div>`;
+  const sells = DATA.stocks.filter(s => s.sell && ["Sell / reduce","Consider trimming"].includes(s.sell.level))
+    .sort((a,b) => b.sell.points - a.sell.points);
+  if (sells.length) h += `<h2 style="color:var(--down)">Sell / trim (news-driven)</h2>` + sells.map(s => stockCard(s, true)).join("");
+  const hot = DATA.stocks.filter(s => !sells.includes(s) && (s.signals.some(g => g.side !== "info") || s.rating === "Buy zone"));
+  h += `<h2>Active setups</h2>` + (hot.length ? hot.map(s => stockCard(s, true)).join("") : '<div class="card empty">No fresh buy setups or warnings right now.</div>');
+  $("#setups").innerHTML = h;
+
+  $("#news").innerHTML = `<h2>Ranked by likely market impact</h2>` + (DATA.news.length ? DATA.news.map(n => {
+    const c = n.sentiment > 0 ? "up" : n.sentiment < 0 ? "down" : "mute";
+    const col = n.sentiment > 0 ? "var(--up)" : n.sentiment < 0 ? "var(--down)" : "var(--mute)";
+    return `<a class="news card" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="nt">${esc(n.title)}</div>
+      <div class="row sub" style="margin-top:6px"><span>${esc(n.source)} · ${ago(n.ts)}</span>
+        <span>${n.tickers.map(t => `<span class="pill" style="margin-left:4px">${esc(t)}</span>`).join("")}</span></div>
+      <div class="row sub" style="margin-top:4px"><span class="${c}">${n.sentiment > 0 ? "Bullish" : n.sentiment < 0 ? "Bearish" : "Neutral"}</span><span>Impact ${n.impact}/10</span></div>
+      <div class="meter"><i style="width:${n.impact*10}%;background:${col}"></i></div></a>`;
+  }).join("") : '<div class="card empty">No headlines in the last few days.</div>');
+
+  $("#all").innerHTML = `<h2>All watched stocks · best setups first</h2>` + DATA.stocks.map(s => stockCard(s, true)).join("");
+}
+
+function tipOn(el){
+  const t = $("#tip");
+  el.addEventListener("pointermove", e => { t.innerHTML = el.dataset.tip; t.style.display = "block";
+    t.style.left = Math.min(e.clientX + 12, innerWidth - 250) + "px"; t.style.top = (e.clientY - 40) + "px"; });
+  el.addEventListener("pointerleave", () => t.style.display = "none");
+}
+
+function renderReview(){
+  const R = DATA && DATA.review; const el = $("#review");
+  if (!R){ el.innerHTML = '<div class="card empty">No track record yet.</div>'; return; }
+  const pctS = v => v == null ? "—" : Math.round(v * 100) + "%";
+  const tile = (v, l, c) => `<div class="card"><div class="tile-v ${c||""}">${v}</div><div class="tile-l">${l}</div></div>`;
+  const hitCls = v => v == null ? "mute" : v >= .55 ? "up" : v < .45 ? "down" : "warn";
+  let h = `<h2>How the app's calls have done</h2><div class="tiles">
+    ${tile(pctS(R.buy.hit), `Buy calls right after 5 days (${R.buy.n})`, hitCls(R.buy.hit))}
+    ${tile(R.buy.avg == null ? "—" : sgn(R.buy.avg), "Avg 5-day move after a buy call", cls(R.buy.avg))}
+    ${tile(pctS(R.sell.hit), `Sell/warning calls right (${R.sell.n})`, hitCls(R.sell.hit))}
+    ${tile(R.graded, `Calls graded · ${R.live} live, rest from the past-year backtest`)}
+  </div>`;
+
+  // Weekly right vs wrong (stacked columns)
+  const W = R.weeks;
+  if (W.length){
+    const max = Math.max(...W.map(w => w.right + w.wrong)), CW = 320, CH = 140, bw = CW / W.length;
+    const bars = W.map((w, i) => {
+      const hR = w.right / max * (CH - 4), hW = w.wrong / max * (CH - 4), x = i * bw + 1, wd = Math.max(bw - 2, 2);
+      const tip = `Week of ${w.week}<br>✓ ${w.right} right · ✗ ${w.wrong} wrong (${Math.round(w.right / (w.right + w.wrong) * 100)}%)`;
+      return `<g class="hov" data-tip="${tip}"><rect x="${i * bw}" y="0" width="${bw}" height="${CH}" fill="transparent"/>
+        <rect x="${x}" y="${CH - hR}" width="${wd}" height="${hR}" rx="2" fill="var(--up)"/>
+        <rect x="${x}" y="${CH - hR - hW}" width="${wd}" height="${Math.max(hW - 2, 0)}" rx="2" fill="var(--down)"/></g>`;
+    }).join("");
+    h += `<h2>Calls right vs wrong, by week (5-day result)</h2><div class="card">
+      <div class="legend"><span><i style="background:var(--up)"></i>Right</span><span><i style="background:var(--down)"></i>Wrong</span></div>
+      <svg viewBox="0 0 ${CW} ${CH + 16}" style="width:100%;height:auto;display:block">
+        <line x1="0" x2="${CW}" y1="${CH}" y2="${CH}" stroke="var(--line)"/>${bars}
+        <text x="0" y="${CH + 13}" font-size="9" fill="var(--mute)">${W[0].week}</text>
+        <text x="${CW}" y="${CH + 13}" font-size="9" fill="var(--mute)" text-anchor="end">${W[W.length - 1].week}</text></svg></div>`;
+  }
+
+  // Hit rate by signal type
+  const T = R.types.filter(t => t.n > 0);
+  if (T.length) h += `<h2>Accuracy by signal · line = 50%</h2><div class="card">` + T.map(t => {
+    const c = t.hit >= 55 ? "var(--up)" : t.hit < 45 ? "var(--down)" : "var(--warn)";
+    const tip = `${esc(t.label)}<br>${t.hit}% right of ${t.n} · avg ${sgn(t.avg)}<br>Weight now ${t.weight.toFixed(2)}${t.muted ? " · alerts muted" : ""}`;
+    return `<div class="hbar hov" data-tip="${tip}"><span>${esc(t.label)}${t.muted ? ' <span class="pill down">muted</span>' : ""}
+        <span class="mute"> · ${t.n}</span></span>
+      <span class="track"><span class="fill" style="width:${t.hit}%;background:${c}"></span><span class="mid"></span></span>
+      <b class="px" style="text-align:right">${t.hit}%</b></div>`;
+  }).join("") + `<div class="sub" style="margin-top:6px">News sentiment weight: ${R.news_weight.toFixed(2)}</div></div>`;
+
+  // Feedback
+  const icon = {good: "✅", bad: "⚠️", change: "🔧", info: "ℹ️"};
+  h += `<h2>What's working · what needs changing</h2><div class="card">` +
+    (R.feedback.length ? R.feedback.map(f => `<div class="fb"><span>${icon[f.kind] || "•"}</span><span>${esc(f.text)}</span></div>`).join("")
+                       : '<div class="empty">Not enough graded calls yet.</div>') + `</div>`;
+
+  // Auto-adjustments
+  h += `<h2>Changes the app made to itself</h2><div class="card">` +
+    (R.changelog.length ? R.changelog.map(c => `<div class="fb"><span class="mute" style="white-space:nowrap">${esc(c.date)}</span><span>🧠 ${esc(c.text)}</span></div>`).join("")
+                        : '<div class="empty">No automatic changes yet.</div>') + `</div>`;
+
+  // Recent calls
+  const res = (r, k) => r[k] == null ? '<span class="mute">…</span>' : `<span class="${cls(r[k])}">${sgn(r[k])}</span>`;
+  h += `<h2>Recent calls</h2><div class="card" style="overflow-x:auto"><table class="calls">
+    <tr><th>Date</th><th>Call</th><th class="n">1d</th><th class="n">5d</th><th class="n">10d</th><th></th></tr>` +
+    R.recent.map(c => `<tr class="hov" data-tip="${esc(c.why)}<br>Entry $${c.price}${c.source === "backtest" ? " · backtest" : ""}">
+      <td class="mute">${esc(c.date.slice(5))}</td>
+      <td><b>${esc(c.ticker)}</b> <span class="${c.side === "buy" ? "up" : "down"}">${c.side === "buy" ? "▲" : "▼"}</span> ${esc(c.label)}</td>
+      <td class="n">${res(c.r, "1")}</td><td class="n">${res(c.r, "5")}</td><td class="n">${res(c.r, "10")}</td>
+      <td>${c.ok == null ? "" : c.ok ? '<span class="up">✓</span>' : '<span class="down">✗</span>'}</td></tr>`).join("") +
+    `</table></div><div class="sub" style="margin-top:6px">A buy call is "right" if the stock is higher 5 trading days later; a sell or warning is right if it's lower.</div>`;
+  el.innerHTML = h;
+  el.querySelectorAll(".hov").forEach(tipOn);
+}
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button, section").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); $("#" + b.dataset.t).classList.add("on"); scrollTo(0,0);
+});
+render();
+renderReview();
+if (location.hash === "#review") document.querySelector('nav button[data-t="review"]').click();
+// Pick up new runs without a manual refresh
+setInterval(async () => {
+  try { const r = await fetch("data.json?" + Date.now()); if (r.ok){ const d = await r.json(); if (d.updated !== DATA?.updated) location.reload(); } } catch(e){}
+}, 5 * 60 * 1000);
+</script>
+</body>
+</html>
