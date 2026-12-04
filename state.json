@@ -1339,7 +1339,25 @@
   "d32bfbd6630e9d01",
   "8c8a64c796c574bd",
   "5306c9eadbffa657",
-  "6b00eca3be2397e6"
+  "6b00eca3be2397e6",
+  "ad615fb23963e2b3",
+  "14214e6643f477b2",
+  "4ae392acc5d00318",
+  "c0862c83137bade6",
+  "840c68e4e009b49d",
+  "a6f8599cc7132226",
+  "44af3046b106d90b",
+  "66e5a1ed1a8ba48b",
+  "8851b767adf243a8",
+  "62d2d712116c8d26",
+  "6ee8694bf5613ed4",
+  "ab09d2f1abb52a85",
+  "352bc1d64410889b",
+  "81b739c10c2f31cf",
+  "8ebbcd1d1d0adf7b",
+  "90a88742faec9f60",
+  "ffe72f19ac6d140f",
+  "263b37247ae90e91"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -1387,7 +1405,20 @@
   "AMD:EXT_ABOVE_RESISTANCE:2026-12-03",
   "NVDA:SELL:2026-12-04:Sell / reduce",
   "FUTURES:2026-12-04:-1",
-  "NVDA:SELL:2026-12-04:Consider trimming"
+  "NVDA:SELL:2026-12-04:Consider trimming",
+  "AMZN:EXT_BELOW_SUPPORT:2026-12-04",
+  "AMZN:EXT_DIP_TO_50MA:2026-12-04",
+  "AVGO:EXT_BELOW_SUPPORT:2026-12-04",
+  "SMCI:EXT_BELOW_SUPPORT:2026-12-04",
+  "AMD:EXT_BELOW_SUPPORT:2026-12-04",
+  "AVGO:EXTMOVE:Pre-market:2026-12-04:-1",
+  "TSM:EXTMOVE:Pre-market:2026-12-04:-1",
+  "NBIS:EXTMOVE:Pre-market:2026-12-04:-2",
+  "ARM:EXTMOVE:Pre-market:2026-12-04:-2",
+  "SMCI:EXTMOVE:Pre-market:2026-12-04:-1",
+  "NVDA:EXTMOVE:Pre-market:2026-12-04:-1",
+  "AMD:EXTMOVE:Pre-market:2026-12-04:-2",
+  "ORCL:EXTMOVE:Pre-market:2026-12-04:-1"
  ],
  "first_run": false
 }
