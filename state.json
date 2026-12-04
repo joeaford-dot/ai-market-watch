@@ -1294,7 +1294,19 @@
   "7745738ede5b1464",
   "18e8b640c262c16b",
   "a6053a4da1323292",
-  "ae1c863f970013ab"
+  "ae1c863f970013ab",
+  "d9cc736527560575",
+  "3724859b2b7cedfb",
+  "bb25f43fdf86a45b",
+  "be5c232fe7ed1e0e",
+  "34b7737d720c8c9f",
+  "ef19324db1bccdb3",
+  "2985235ad047a49b",
+  "1c75e35c243a6310",
+  "dd85c1d5e67c8e9d",
+  "089ae232f7e59963",
+  "6aaa860de19b9779",
+  "915652356649c9d2"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -1339,7 +1351,9 @@
   "AMD:NEAR_RESISTANCE:2026-12-03",
   "VST:SELL_BREAKDOWN:2026-12-03",
   "AVGO:EXT_ABOVE_RESISTANCE:2026-12-03",
-  "AMD:EXT_ABOVE_RESISTANCE:2026-12-03"
+  "AMD:EXT_ABOVE_RESISTANCE:2026-12-03",
+  "NVDA:SELL:2026-12-04:Sell / reduce",
+  "FUTURES:2026-12-04:-1"
  ],
  "first_run": false
 }
