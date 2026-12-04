@@ -1218,7 +1218,33 @@
   "02d7b8912b32b060",
   "20538f5d71d91335",
   "e94f1d1b33289dea",
-  "80644f4cb1026cd0"
+  "80644f4cb1026cd0",
+  "d738dd21199093a0",
+  "24b4d6ea6588fedf",
+  "b238a6ce26231747",
+  "9b910e8a41178e77",
+  "5324407418031b3f",
+  "44d06e4746c239d6",
+  "e11c6d8539c29c91",
+  "022e80bc23a73a7f",
+  "94d355659cb8640b",
+  "b82f1afc853d92ae",
+  "fcd4fa4ca9587c22",
+  "fef9bd1b585e2836",
+  "89420e18c2320b05",
+  "b8830217ed3af2fc",
+  "164e46a0916ddcd7",
+  "2104e4dac5952d17",
+  "4ee6667491c5bf99",
+  "9baf8a514d568e64",
+  "53b8ed5c4b3d495d",
+  "ec55c1525630f372",
+  "67be785086232a2d",
+  "343de89be65ccd28",
+  "6730a751a0748332",
+  "f9c0b77bcfd0cb99",
+  "3b2290a2a1a46e7f",
+  "2dd4c7fc6a9f6898"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -1261,7 +1287,9 @@
   "META:SELL_BREAKDOWN:2026-12-03",
   "AVGO:BREAKOUT:2026-12-03",
   "AMD:NEAR_RESISTANCE:2026-12-03",
-  "VST:SELL_BREAKDOWN:2026-12-03"
+  "VST:SELL_BREAKDOWN:2026-12-03",
+  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-03",
+  "AMD:EXT_ABOVE_RESISTANCE:2026-12-03"
  ],
  "first_run": false
 }
