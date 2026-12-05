@@ -1930,7 +1930,10 @@
   "575951f602e35aab",
   "b1cfaab0242e2d4a",
   "125735f58450b7e8",
-  "b88f8eca51181270"
+  "b88f8eca51181270",
+  "e7fc93b1833ea876",
+  "d11331e3308cbe9f",
+  "75bf1f586c92ff80"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2013,7 +2016,11 @@
   "NBIS:EXTMOVE:After-hours:2026-12-04:-1",
   "FUTURES:2026-12-04:-2",
   "NBIS:SELL:2026-12-04:Sell / reduce",
-  "NVDA:EXTMOVE:After-hours:2026-12-04:-1"
+  "NVDA:EXTMOVE:After-hours:2026-12-04:-1",
+  "NVDA:SELL:2026-12-05:Sell / reduce",
+  "AMZN:SELL:2026-12-05:Sell / reduce",
+  "NBIS:SELL:2026-12-05:Sell / reduce",
+  "FUTURES:2026-12-05:-2"
  ],
  "first_run": false
 }
