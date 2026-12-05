@@ -1933,7 +1933,13 @@
   "b88f8eca51181270",
   "e7fc93b1833ea876",
   "d11331e3308cbe9f",
-  "75bf1f586c92ff80"
+  "75bf1f586c92ff80",
+  "3247dcf5c668876f",
+  "31eaf4c443a375a3",
+  "e1bb25b700001e5b",
+  "928eb80a10f982e5",
+  "b0f1c6f0d24eba45",
+  "5595aab53643f90f"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2020,7 +2026,8 @@
   "NVDA:SELL:2026-12-05:Sell / reduce",
   "AMZN:SELL:2026-12-05:Sell / reduce",
   "NBIS:SELL:2026-12-05:Sell / reduce",
-  "FUTURES:2026-12-05:-2"
+  "FUTURES:2026-12-05:-2",
+  "NBIS:SELL:2026-12-05:Consider trimming"
  ],
  "first_run": false
 }
