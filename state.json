@@ -2016,7 +2016,36 @@
   "0023b6a4de7fd3af",
   "45202d4a71465887",
   "de642f5baa320301",
-  "94fa45cfcf76a0ce"
+  "94fa45cfcf76a0ce",
+  "fecc16291be4f7ca",
+  "9fb4c07644bbcf3f",
+  "a9bf42c8a8ea81fb",
+  "8da457972a12a7fc",
+  "664149995233a03d",
+  "e46bcf350c301944",
+  "b27547d261cb0ff4",
+  "d35e10652c2f9483",
+  "d942a46e30e38708",
+  "08b123fb1e0d0470",
+  "81aa0a22a6ea1e63",
+  "788984feec8a0b4f",
+  "9b3d0bed6f1780d1",
+  "b4ac6fff04d8ef45",
+  "d4b9ec58ce58aa5d",
+  "631bbaab34dbbffb",
+  "4b7fb52ba39be369",
+  "75489cb6c69a9c91",
+  "2e5bf017a8833481",
+  "97f858ea5071f959",
+  "ec2412776f23b087",
+  "982eedf60191f8cf",
+  "1a25a97ff33fafc0",
+  "e97e7c8cd86499b1",
+  "ec4b9e43be4f4640",
+  "4bfb2faaa596009a",
+  "159c421a094ef967",
+  "db67148a85d60503",
+  "3f78baa5e963cf10"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2105,7 +2134,8 @@
   "NBIS:SELL:2026-12-05:Sell / reduce",
   "FUTURES:2026-12-05:-2",
   "NBIS:SELL:2026-12-05:Consider trimming",
-  "FUTURES:2026-12-05:-1"
+  "FUTURES:2026-12-05:-1",
+  "SMCI:SELL:2026-12-05:Sell / reduce"
  ],
  "first_run": false
 }
