@@ -2283,7 +2283,15 @@
   "e536c275f2bbe06e",
   "a699b6f10b5a081f",
   "c334a8deda76256f",
-  "fcc8f677012bc490"
+  "fcc8f677012bc490",
+  "4d8c9c1e13f60d88",
+  "7fd715f0adaccebd",
+  "c2d5560dd50cce77",
+  "d03681537316144a",
+  "b016921737a05ca3",
+  "12be3e7f39174e77",
+  "4f0c029845bf8f39",
+  "22a61d529de9221a"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2374,7 +2382,11 @@
   "NBIS:SELL:2026-12-05:Consider trimming",
   "FUTURES:2026-12-05:-1",
   "SMCI:SELL:2026-12-05:Sell / reduce",
-  "AMD:SELL:2026-12-05:Sell / reduce"
+  "AMD:SELL:2026-12-05:Sell / reduce",
+  "NVDA:SELL:2026-12-06:Sell / reduce",
+  "AMD:SELL:2026-12-06:Sell / reduce",
+  "SMCI:SELL:2026-12-06:Sell / reduce",
+  "FUTURES:2026-12-06:-2"
  ],
  "first_run": false
 }
