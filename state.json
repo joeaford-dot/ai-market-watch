@@ -2409,7 +2409,27 @@
   "9253acfce6e43a6b",
   "0366abe929553bbf",
   "0be4cd8cf923d86e",
-  "8d77f884f75fd978"
+  "8d77f884f75fd978",
+  "11bd7d8e02eb7fdc",
+  "ae960bf3cb26344c",
+  "907f49c809e2fd02",
+  "52858aed79e0cbf9",
+  "270682633ced42d6",
+  "6ddeb739b63a297d",
+  "730edce9588af095",
+  "3e4037a80f3d7a99",
+  "8f15ed9d43dcba63",
+  "89d4304c4a7f53ed",
+  "682d490a417b5d53",
+  "6904c7d109055055",
+  "705168db67ec7373",
+  "6d9e11e52cbd1f9b",
+  "c4d75be43363508d",
+  "a71e3d0c79df5d60",
+  "566ee0fa9595bc25",
+  "579c40530465cd6c",
+  "67f3990abd408b5e",
+  "a751bf3f9167c7d1"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2505,7 +2525,8 @@
   "AMD:SELL:2026-12-06:Sell / reduce",
   "SMCI:SELL:2026-12-06:Sell / reduce",
   "FUTURES:2026-12-06:-2",
-  "FUTURES:2026-12-06:-1"
+  "FUTURES:2026-12-06:-1",
+  "ARM:SELL:2026-12-06:Sell / reduce"
  ],
  "first_run": false
 }
