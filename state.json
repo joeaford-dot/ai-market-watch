@@ -2506,7 +2506,22 @@
   "78ae8df88ac7036b",
   "73235730e8c680e2",
   "eea71220f6238bac",
-  "598cec3994661020"
+  "598cec3994661020",
+  "5079a6a279b50983",
+  "69f3b743ac9a90e4",
+  "5e041b8acfda41a6",
+  "3fb7ad0b02af0f3d",
+  "3714e3d578003176",
+  "b9dd4a091040bd78",
+  "8aa4a11da9b964b7",
+  "9a20427d6737f2df",
+  "fdcae56d2c8b2832",
+  "581f0d3d49e2a28e",
+  "e6318d8890656e79",
+  "96fa663515e5645f",
+  "9b56ce9874e0d737",
+  "049e5160418901b6",
+  "1518aeb021e71725"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2603,7 +2618,8 @@
   "SMCI:SELL:2026-12-06:Sell / reduce",
   "FUTURES:2026-12-06:-2",
   "FUTURES:2026-12-06:-1",
-  "ARM:SELL:2026-12-06:Sell / reduce"
+  "ARM:SELL:2026-12-06:Sell / reduce",
+  "AMZN:SELL:2026-12-06:Sell / reduce"
  ],
  "first_run": false
 }
