@@ -1,22 +1,5 @@
 {
  "seen_news": [
-  "570ab490cc746d45",
-  "478eff871fb949d9",
-  "7b693a93232cd4d6",
-  "ec83ab7eadf2599e",
-  "7664c683e8b4b567",
-  "da332780405c1fb6",
-  "6a6e171444cce1f4",
-  "25834a4270b8f8ca",
-  "ae6c84b21022ca09",
-  "c93e69c826be5232",
-  "a58fb323ae24479c",
-  "1973567f44eb2f0b",
-  "ebd427f8265dce94",
-  "70d010117def23fe",
-  "597209477a1f554c",
-  "4592a814522383df",
-  "708199ace6e0323b",
   "9124e0a5eb03de80",
   "607e918aa9291f90",
   "2731fe849bbe3dcd",
@@ -2999,7 +2982,24 @@
   "87c68d0f56634847",
   "2598bc555a448b16",
   "bfd21ee8470245d3",
-  "86187b609e3626a9"
+  "86187b609e3626a9",
+  "d0d49be8a61671e4",
+  "be19dfb66c41391a",
+  "59f75ef30c850309",
+  "6edbbe95aa194ca1",
+  "1c699499a07e95cb",
+  "2b0ecd652b7b6a12",
+  "1661e8cc5af81019",
+  "46d83b0e60e57481",
+  "84a24cfc201f8f60",
+  "528cd88118167e7e",
+  "895ef8f0ea4999f5",
+  "261fc4b030ce83ec",
+  "3555b417e16b2a87",
+  "f4cec7569945f18d",
+  "0941accd10286d08",
+  "dea426413b74af74",
+  "33a516c11a03c82b"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3118,7 +3118,8 @@
   "AMZN:NEAR_RESISTANCE:2026-12-07",
   "AMD:BREAKDOWN:2026-12-07",
   "ORCL:SELL:2026-12-07:Sell / reduce",
-  "FUTURES:2026-12-07:-1"
+  "FUTURES:2026-12-07:-1",
+  "SMCI:EXTMOVE:After-hours:2026-12-07:-1"
  ],
  "first_run": false
 }
