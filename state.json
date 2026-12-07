@@ -2669,7 +2669,31 @@
   "2c3db51500135333",
   "d2b06647a1af7f77",
   "1d631e499fa749dc",
-  "fc6ed745e6594ca1"
+  "fc6ed745e6594ca1",
+  "7ef7b2a79e1535ba",
+  "0702f3c1b4af4623",
+  "1d5c0b43eeb28687",
+  "e6ca3d82981cf5f4",
+  "ea3841ce0757e283",
+  "7d54dab49e861790",
+  "06e0c218468dc0df",
+  "b11a8e23fcc13264",
+  "a7769aaf354c197c",
+  "3de22b543cd27e75",
+  "bb40c86d89a20406",
+  "445da6e6b53e634d",
+  "fa3281f341051a2a",
+  "0c8e599ffbff3093",
+  "095616aa9c1937da",
+  "f6300068c8b2e34d",
+  "2d7b92fa7cd2f912",
+  "3d6c43e6a0bb5766",
+  "1d6784f7d704b482",
+  "33dce8239c1a1238",
+  "a37b79872a112722",
+  "e926c411eb064ad9",
+  "e75116f20953aa6e",
+  "3701f517d7d739cd"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -2767,7 +2791,10 @@
   "FUTURES:2026-12-06:-2",
   "FUTURES:2026-12-06:-1",
   "ARM:SELL:2026-12-06:Sell / reduce",
-  "AMZN:SELL:2026-12-06:Sell / reduce"
+  "AMZN:SELL:2026-12-06:Sell / reduce",
+  "ARM:SELL:2026-12-07:Sell / reduce",
+  "NVDA:SELL:2026-12-07:Sell / reduce",
+  "SMCI:SELL:2026-12-07:Sell / reduce"
  ],
  "first_run": false
 }
