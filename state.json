@@ -1,14 +1,5 @@
 {
  "seen_news": [
-  "a607a9d5a1ed22fe",
-  "fee39deb37eb804f",
-  "513c28d112eb0bc0",
-  "6a9a1391459895ba",
-  "42eb8c097e3e4bed",
-  "d30636b2dea41c77",
-  "d1ae6ef4d2cca9cf",
-  "3105a44b4ba38ae9",
-  "8ecc6174a3e115c1",
   "ea44508e771b530f",
   "88d70f7d8ac096d1",
   "b9e2a2c5072753f7",
@@ -2999,7 +2990,16 @@
   "61393c2d2584fc8c",
   "588bede47a0ba9e4",
   "57839d9594d5579d",
-  "12dfd376023b5cc9"
+  "12dfd376023b5cc9",
+  "0377477cb5696f35",
+  "59cc78843a4b7a0a",
+  "b098cbbce20aa833",
+  "280283e5150a9dad",
+  "5af978310a3d531b",
+  "3498448d819c9b6f",
+  "2479ac137a4f3376",
+  "68571ad1d97a00b3",
+  "ab92a7847ccdbcfd"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3119,7 +3119,9 @@
   "AMD:BREAKDOWN:2026-12-07",
   "ORCL:SELL:2026-12-07:Sell / reduce",
   "FUTURES:2026-12-07:-1",
-  "SMCI:EXTMOVE:After-hours:2026-12-07:-1"
+  "SMCI:EXTMOVE:After-hours:2026-12-07:-1",
+  "ARM:SELL:2026-12-08:Consider trimming",
+  "NVDA:SELL:2026-12-08:Sell / reduce"
  ],
  "first_run": false
 }
