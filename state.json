@@ -1,19 +1,5 @@
 {
  "seen_news": [
-  "504057d0020d4e33",
-  "89d1a87c5f6b476d",
-  "004d328921e534b5",
-  "c30ba06f76fd9fa3",
-  "512e01f0d45b6a95",
-  "c5cec4ac4af00191",
-  "bf9740adf282e19f",
-  "aec458e064a1a112",
-  "21bce8fd1c4a2986",
-  "2b3d07f17619f507",
-  "2a518befbef143a9",
-  "3edd934486e35d6c",
-  "2881a8d66d21cc71",
-  "9e2cddfbc72e8c7b",
   "f48d9cbd59f3ce55",
   "96eb6e4ea79ed77e",
   "0262615c8c55acb1",
@@ -2999,7 +2985,21 @@
   "36558d602c06d432",
   "999859255033bac0",
   "746e31fb8af80962",
-  "9dc10af00514ca5b"
+  "9dc10af00514ca5b",
+  "8f1d01419b00c07a",
+  "1d138d2687a67df3",
+  "331289904742604d",
+  "04b68f8da5910c5f",
+  "bd6f050f657b9c2d",
+  "e0fa36c80cfa1e29",
+  "c55a01925023a85d",
+  "0abc843a36446f39",
+  "3665dc447998b7e7",
+  "63836ac041a2d692",
+  "06aa279a2418d783",
+  "7945b58be4c29221",
+  "16d63e2314082adb",
+  "db14801ec6b467e6"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3193,7 +3193,8 @@
   "AVGO:BREAKOUT:2026-12-11",
   "META:SELL:2026-12-11:Consider trimming",
   "GOOGL:SELL:2026-12-11:Consider trimming",
-  "META:EXT_ABOVE_RESISTANCE:2026-12-11"
+  "META:EXT_ABOVE_RESISTANCE:2026-12-11",
+  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-11"
  ],
  "first_run": false
 }
