@@ -1,12 +1,5 @@
 {
  "seen_news": [
-  "a2ee32c09a828d9c",
-  "22aebb4f26bfbd0a",
-  "e3f7e4611377d31c",
-  "0eaac9c3921c4273",
-  "5684bd0a32d3e040",
-  "52a7057b996c391c",
-  "20f6bb46af610ad7",
   "dc15f19ca49c972c",
   "340dd5107abfc3e0",
   "c6d2b058881b9b0d",
@@ -2999,7 +2992,14 @@
   "0a2bf690dea7650b",
   "85749b6edc97f43d",
   "cd246fb0699cab33",
-  "4ca66b6d79746548"
+  "4ca66b6d79746548",
+  "df340688d0637e59",
+  "daf5652113300450",
+  "3f214c75afa1cb28",
+  "57ebe8ff19d67a97",
+  "f6f019e1ce48096e",
+  "d986599d4b138d91",
+  "679fdb7c636695a9"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3194,7 +3194,11 @@
   "META:SELL:2026-12-11:Consider trimming",
   "GOOGL:SELL:2026-12-11:Consider trimming",
   "META:EXT_ABOVE_RESISTANCE:2026-12-11",
-  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-11"
+  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-11",
+  "NBIS:SELL:2026-12-12:Consider trimming",
+  "SMCI:SELL:2026-12-12:Consider trimming",
+  "PLTR:SELL:2026-12-12:Consider trimming",
+  "NVDA:SELL:2026-12-12:Sell / reduce"
  ],
  "first_run": false
 }
