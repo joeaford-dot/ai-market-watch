@@ -1,15 +1,5 @@
 {
  "seen_news": [
-  "5e465fd1fe1ae26c",
-  "21cbb9ed3d3fab4b",
-  "d331f825e782da5f",
-  "2aa1e277638b1492",
-  "bfb8a950b78ec8cd",
-  "10d5fb1771c2e657",
-  "e5513da87f8beeef",
-  "45d1074eff6a940f",
-  "b252cc00322d2391",
-  "b6ed371a2086159e",
   "498ced87a8428e6b",
   "1d1cd1ca97068b2e",
   "7f6009afc5868c7f",
@@ -2999,7 +2989,17 @@
   "7c399032174ef27c",
   "b3ae3e7540ee4594",
   "f0a1a3d766271083",
-  "69ff36f0ed2d163b"
+  "69ff36f0ed2d163b",
+  "58fc8dc548c478e4",
+  "7f236afdea85af0e",
+  "faf304389f7bbe66",
+  "cabd6104c15d7c6f",
+  "1b06d97af343db15",
+  "e1990e3fef3979b8",
+  "f67df88742844097",
+  "4f900bdbf3f8bffd",
+  "b419c2a76567a39f",
+  "d7d8309ff79f3404"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3200,7 +3200,8 @@
   "PLTR:SELL:2026-12-12:Consider trimming",
   "NVDA:SELL:2026-12-12:Sell / reduce",
   "NVDA:SELL:2026-12-12:Consider trimming",
-  "NVDA:SELL:2026-12-13:Consider trimming"
+  "NVDA:SELL:2026-12-13:Consider trimming",
+  "MSFT:SELL:2026-12-13:Consider trimming"
  ],
  "first_run": false
 }
