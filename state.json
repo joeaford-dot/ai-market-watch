@@ -1,23 +1,5 @@
 {
  "seen_news": [
-  "a7b168dd55863114",
-  "ab1b5e7d52299f98",
-  "e992857ec89c0ab8",
-  "147f5bf086ac6e58",
-  "e8707f96e4a8b9a4",
-  "d7c546e392f6419d",
-  "cc0c28b2d85f9f07",
-  "02d50683a8d5e095",
-  "c1890cae116f5073",
-  "a9923532635c3820",
-  "fa732d337e9bfd4c",
-  "d77203c29f01c729",
-  "3c6471050490fdd8",
-  "1fcc42d8849976ac",
-  "ded8b66042267293",
-  "ebdd22b9ea649a38",
-  "71fb3c54d3d2e67b",
-  "c466abd8154719ec",
   "dbd122f27309b059",
   "1643d92ed630d8cd",
   "c29261b7515e7581",
@@ -2999,7 +2981,25 @@
   "c66a5c11d4f1f908",
   "74f22ae93eec3b43",
   "503223811032e6be",
-  "a5664ffcf95a536c"
+  "a5664ffcf95a536c",
+  "eb7f88e764d26799",
+  "fc4351acfcbef1a3",
+  "3bd5cc669a60c07e",
+  "156a4cfe7fb60d35",
+  "12aa3c2392fbb712",
+  "58917702f59a99b8",
+  "59da12fc0d684b1f",
+  "57a67d9bf8f29739",
+  "4031dd9e3740cbf5",
+  "792832587b1ae525",
+  "c69988cafc131310",
+  "49fd9848061b446a",
+  "b528c9e416050e2a",
+  "54082a4c729b4e33",
+  "c60ac3cd8b3b4245",
+  "f1815277eed1d553",
+  "783a973f006bdbad",
+  "5f396404528990e8"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3249,7 +3249,8 @@
   "AVGO:SELL_WEAK_MKT_RALLY:2026-12-16",
   "AVGO:BREAKOUT:2026-12-16",
   "AMD:NEAR_RESISTANCE:2026-12-16",
-  "ARM:SELL_WEAK_MKT_RALLY:2026-12-16"
+  "ARM:SELL_WEAK_MKT_RALLY:2026-12-16",
+  "META:NEAR_RESISTANCE:2026-12-16"
  ],
  "first_run": false
 }
