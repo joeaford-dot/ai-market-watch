@@ -1,17 +1,5 @@
 {
  "seen_news": [
-  "8772a13ce0689c76",
-  "d082f85682a42572",
-  "22e616f38d75a58f",
-  "93eefc8647f96b0e",
-  "40ecec3b1683fcf2",
-  "ceaa2e28f6a340e0",
-  "c1bc91d4e51fcf1c",
-  "bdbe383158f8e463",
-  "931e0ee30ee541cb",
-  "c59ecf07e7651b00",
-  "adc1c6ab5b9f5b31",
-  "14e74bf40b7b5239",
   "cef0f20a4864afc2",
   "dce99a5d14a95db1",
   "26a8abc720908b8d",
@@ -2999,7 +2987,19 @@
   "549c9e84b3c768ae",
   "bded7e998f165771",
   "a727b1d617892440",
-  "69f3e3707552a8a0"
+  "69f3e3707552a8a0",
+  "d74af229177c9bab",
+  "7620e521d9ca21df",
+  "fc866f92193f228e",
+  "98ddd2d1b083369d",
+  "50f4359162dddbe3",
+  "b3902ec0ca9bf4aa",
+  "6001efa30ade4c06",
+  "7a214c31570d1bed",
+  "2a6b345e8e7ad854",
+  "bad6cacc79fe88a6",
+  "8360b4a5aed0f64b",
+  "2935084fc63482c7"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3231,7 +3231,8 @@
   "ARM:SELL_WEAK_MKT_RALLY:2026-12-15",
   "AVGO:SELL_WEAK_MKT_RALLY:2026-12-15",
   "AVGO:BREAKOUT:2026-12-15",
-  "FUTURES:2026-12-16:1"
+  "FUTURES:2026-12-16:1",
+  "NVDA:SELL:2026-12-16:Consider trimming"
  ],
  "first_run": false
 }
