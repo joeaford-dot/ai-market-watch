@@ -1,16 +1,5 @@
 {
  "seen_news": [
-  "adea2aa70d43138f",
-  "a9c388f2a1b60e8d",
-  "6cec8b6629b205cf",
-  "a5eec081e6c83bbc",
-  "a82031a57c9f4b45",
-  "0ad5dd8a198990de",
-  "30a64acf6505dd43",
-  "d93b0b9660045246",
-  "3816bfd735814be8",
-  "b8afe6e49519e96a",
-  "37bdda57c6a27648",
   "8772a13ce0689c76",
   "d082f85682a42572",
   "22e616f38d75a58f",
@@ -2999,7 +2988,18 @@
   "7cd8bdbbf69321d4",
   "38627655276d7082",
   "555ee721d9e45fea",
-  "350b222cfe2576c0"
+  "350b222cfe2576c0",
+  "395c76fbb781abd9",
+  "c34b3b962c0ff053",
+  "53dd31a29137b6ea",
+  "ee853ef131ee2b0f",
+  "8308827dbb7ef068",
+  "2bc538d0dffd471a",
+  "860e67e164dcb625",
+  "549c9e84b3c768ae",
+  "bded7e998f165771",
+  "a727b1d617892440",
+  "69f3e3707552a8a0"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3230,7 +3230,8 @@
   "MSFT:NEAR_RESISTANCE:2026-12-15",
   "ARM:SELL_WEAK_MKT_RALLY:2026-12-15",
   "AVGO:SELL_WEAK_MKT_RALLY:2026-12-15",
-  "AVGO:BREAKOUT:2026-12-15"
+  "AVGO:BREAKOUT:2026-12-15",
+  "FUTURES:2026-12-16:1"
  ],
  "first_run": false
 }
