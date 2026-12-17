@@ -1,20 +1,5 @@
 {
  "seen_news": [
-  "e179bba5541e2842",
-  "3b27b89166336e93",
-  "1f4876c30a25ff3e",
-  "92329972d13d276e",
-  "aad0bba70913cdad",
-  "4e336707dc01ab9d",
-  "b7dace87793ea143",
-  "d6a8bcc6e8ec1d10",
-  "d962a72a5de9f589",
-  "38e74e5da3b0fb5e",
-  "69f63a285f5c6f72",
-  "5b94943fceee606b",
-  "00cdb8cce18666f0",
-  "2544febdc8cbe72f",
-  "c7cf9fd262097e78",
   "54227ae99c1d3097",
   "7e52ff90ad89ce70",
   "bcf2cf3db9a1e724",
@@ -2999,7 +2984,22 @@
   "08072e5b662f00b4",
   "5f1d69d843d99999",
   "a4e9d5227427b544",
-  "58ce457664468ea7"
+  "58ce457664468ea7",
+  "43eed22f571b95f4",
+  "8a9f7ef2ecbb3f07",
+  "cb54e45c3da11102",
+  "6d6720c72f6d1bdd",
+  "3b137775f51fccd2",
+  "0d0113ad38fd467e",
+  "19b345faa5942768",
+  "da73fd0d25c48113",
+  "da9c4c8b954739b8",
+  "a0f4cebdd584ecae",
+  "bc35807b54072c29",
+  "8780020ad9054fbf",
+  "a44de958bee3ca0c",
+  "f7e079724656a90b",
+  "e19ebf326d0a0c46"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3293,7 +3293,8 @@
   "NVDA:SELL:2026-12-17:Consider trimming",
   "SMCI:NEAR_RESISTANCE:2026-12-17",
   "FUTURES:2026-12-17:4",
-  "AMD:EXT_BELOW_SUPPORT:2026-12-17"
+  "AMD:EXT_BELOW_SUPPORT:2026-12-17",
+  "VST:EXT_BELOW_SUPPORT:2026-12-17"
  ],
  "first_run": false
 }
