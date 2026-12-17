@@ -1,14 +1,5 @@
 {
  "seen_news": [
-  "ce1caf7b12dd17f1",
-  "23b97a2fc60cd3ef",
-  "9aab6a880c39ed45",
-  "6b9c569d751a2ebc",
-  "543f90b6680d87a3",
-  "e4b0f98a03aa9bac",
-  "b1ac4a01abccd0d4",
-  "ab8ed853adae24b0",
-  "a2ca29e67d546c00",
   "d18f045ba5dafa70",
   "f0b755dc6e9bc626",
   "4a62dd13758ee048",
@@ -2999,7 +2990,16 @@
   "8825723159103c35",
   "1ce78160486a83d6",
   "a51ae764f421d837",
-  "06021e9e985ca141"
+  "06021e9e985ca141",
+  "4c20456d8ed0888e",
+  "4af54f82e7a81e77",
+  "e1ad3937cc306095",
+  "060d8b3ccfcb3580",
+  "7f3d6b43f8cfd9b0",
+  "2bc5e93da3619e5f",
+  "0323b425c269a95c",
+  "76071f17f8aed7dc",
+  "4144e7513a70fbb8"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3255,7 +3255,8 @@
   "FUTURES:2026-12-16:2",
   "FUTURES:2026-12-16:3",
   "NVDA:SELL:2026-12-17:Sell / reduce",
-  "FUTURES:2026-12-17:1"
+  "FUTURES:2026-12-17:1",
+  "AMZN:SELL:2026-12-17:Consider trimming"
  ],
  "first_run": false
 }
