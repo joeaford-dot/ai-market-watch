@@ -1,14 +1,5 @@
 {
  "seen_news": [
-  "3885402e724dcaeb",
-  "790c1e1868839c33",
-  "cda0617465057107",
-  "4aef11c203d5f4a2",
-  "f1b00d5885eb285c",
-  "8179fe9b4aec1479",
-  "7d3ec1ac2aaf64f5",
-  "f7ad59253fcc0b7a",
-  "8cfa8990ab5e1e20",
   "2d0a4ff9904dae54",
   "4e56bd3845c13bd8",
   "756ba5cdc69a9a1b",
@@ -2999,7 +2990,16 @@
   "1c917f65223cb7fb",
   "01f01cf034e106dc",
   "3f1f16eba0fccfaa",
-  "06f0811485526eae"
+  "06f0811485526eae",
+  "b8cd4e03449aa681",
+  "da1ef3af23c0e63e",
+  "e66b2dc91fde4e46",
+  "de84cbf7ca18cdb5",
+  "7322c82f79a70c60",
+  "89171de28922974f",
+  "1489eda9518ff3fb",
+  "073503f28bbd12eb",
+  "31f0c2b29a0a56b1"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3252,7 +3252,8 @@
   "ARM:SELL_WEAK_MKT_RALLY:2026-12-16",
   "META:NEAR_RESISTANCE:2026-12-16",
   "AVGO:NEAR_RESISTANCE:2026-12-16",
-  "FUTURES:2026-12-16:2"
+  "FUTURES:2026-12-16:2",
+  "FUTURES:2026-12-16:3"
  ],
  "first_run": false
 }
