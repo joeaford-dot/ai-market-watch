@@ -1,20 +1,5 @@
 {
  "seen_news": [
-  "54227ae99c1d3097",
-  "7e52ff90ad89ce70",
-  "bcf2cf3db9a1e724",
-  "00e90eb13bd88ce0",
-  "4f361fb3d4b9291f",
-  "922e6144595fd48e",
-  "fa3da7a785964be4",
-  "1c197cc64abf22c9",
-  "e33e31fe83a28cce",
-  "38e3b38ac4f6a1a6",
-  "1514fcf343f90876",
-  "9ea68573a097f59e",
-  "5ac1da7ae548f972",
-  "e2a41900e5120b8e",
-  "8dc55036ff886cd9",
   "72ba5b71cf3773d6",
   "0087e431c27c961a",
   "205d41f4fcacbbac",
@@ -2999,7 +2984,22 @@
   "8780020ad9054fbf",
   "a44de958bee3ca0c",
   "f7e079724656a90b",
-  "e19ebf326d0a0c46"
+  "e19ebf326d0a0c46",
+  "ab35906ad1ad9bd0",
+  "ff71f99faafece34",
+  "73f5f410df7ad761",
+  "cb45d6fce3373d15",
+  "8601c5826a26a3ab",
+  "2dee57a48a916dd6",
+  "c87e032c2a0463e1",
+  "54dfd9c7d9516ff6",
+  "214f4c7d9e758b6e",
+  "7a3a9ef0490b6f61",
+  "691208db2e59e447",
+  "ac9190a6a272d34c",
+  "06dba96550ce3249",
+  "27e2a8bce82cf959",
+  "d1badd0b6ccb17a8"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3294,7 +3294,11 @@
   "SMCI:NEAR_RESISTANCE:2026-12-17",
   "FUTURES:2026-12-17:4",
   "AMD:EXT_BELOW_SUPPORT:2026-12-17",
-  "VST:EXT_BELOW_SUPPORT:2026-12-17"
+  "VST:EXT_BELOW_SUPPORT:2026-12-17",
+  "AMD:EXTMOVE:After-hours:2026-12-17:-1",
+  "ARM:EXTMOVE:After-hours:2026-12-17:-1",
+  "NBIS:EXTMOVE:After-hours:2026-12-17:-1",
+  "SMCI:EXTMOVE:After-hours:2026-12-17:-1"
  ],
  "first_run": false
 }
