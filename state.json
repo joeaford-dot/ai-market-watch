@@ -1,16 +1,5 @@
 {
  "seen_news": [
-  "6ca7da05e299682d",
-  "a4989ee0878c39dd",
-  "07c06e063e2bf8cc",
-  "3f61ece171a634ca",
-  "08b6c02d20d50841",
-  "98997a18d166ac28",
-  "e00ee53ec16832a9",
-  "72dfa27546ff39de",
-  "54f6a7257957cc2c",
-  "95876f3b8bce5b68",
-  "bf66837383926e88",
   "35b03016f1f79d6f",
   "59feb61589741c95",
   "73168a7b1e093d85",
@@ -2999,7 +2988,18 @@
   "eb787988b84431ee",
   "751fd67097bfbab6",
   "93dc7f11a8e8ecc8",
-  "8729bb2e92932f78"
+  "8729bb2e92932f78",
+  "0440d626b5e6e1b2",
+  "cab4a5b95c212b52",
+  "45e104140df159ee",
+  "ddd710ded2d8ac1e",
+  "77fa58e3fcff19de",
+  "d863034cfc6374a2",
+  "f74a2d9b8af76848",
+  "2f2475c283c7a4df",
+  "369bc238c94136d2",
+  "3fac2c6e9355468e",
+  "fa553ce5ff74eeee"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3253,7 +3253,9 @@
   "META:NEAR_RESISTANCE:2026-12-16",
   "AVGO:NEAR_RESISTANCE:2026-12-16",
   "FUTURES:2026-12-16:2",
-  "FUTURES:2026-12-16:3"
+  "FUTURES:2026-12-16:3",
+  "NVDA:SELL:2026-12-17:Sell / reduce",
+  "FUTURES:2026-12-17:1"
  ],
  "first_run": false
 }
