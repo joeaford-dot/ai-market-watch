@@ -1,16 +1,5 @@
 {
  "seen_news": [
-  "8c5c47e82fd6dfc8",
-  "2756918d3ab1e548",
-  "b154c53a182a0c98",
-  "864f34c20bd629d0",
-  "b4b4ff7c93d621e0",
-  "d5a0db0362ed8e54",
-  "b6803c74ef1dcbb0",
-  "99aa6537591c8f90",
-  "8d44dd557bbcb905",
-  "f13eb39fcedc2f8a",
-  "1f2f3321c476204c",
   "bcf02b3c3fa4e33d",
   "80b5d4e8f5d6d6a8",
   "a5222088ac0c9e6d",
@@ -2999,7 +2988,18 @@
   "d6b7edbda93d572e",
   "d1ef7699d966ead4",
   "72677ec8b44f6b6e",
-  "afe5d1ad55262934"
+  "afe5d1ad55262934",
+  "85ccdef3392254b6",
+  "cbd349e5de8df7b8",
+  "2613e06880917454",
+  "3a0ab1f06ddf45c8",
+  "de6dddf992db739c",
+  "774c14ce99d1922a",
+  "a1d5e66641c7e742",
+  "179eca01995aa533",
+  "acd0acd651809e08",
+  "5742e62c5dd7e0a6",
+  "f0531e7b10f09335"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3301,7 +3301,8 @@
   "SMCI:EXTMOVE:After-hours:2026-12-17:-1",
   "AMZN:EXT_ABOVE_RESISTANCE:2026-12-17",
   "VST:EXT_ABOVE_RESISTANCE:2026-12-17",
-  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-17"
+  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-17",
+  "FUTURES:2026-12-17:3"
  ],
  "first_run": false
 }
