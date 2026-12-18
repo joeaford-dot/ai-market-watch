@@ -1,23 +1,5 @@
 {
  "seen_news": [
-  "8660a32ad19f7326",
-  "c6f3c1049d7b0f59",
-  "383c7150c086a3d5",
-  "065d563ffd5a505a",
-  "b50da28def392fce",
-  "69794f83382d9950",
-  "96c6173bb857164c",
-  "1538c61cc3686d19",
-  "eeffc86a4bbc4f41",
-  "92666d7a104b6f92",
-  "c06374b44d9047ed",
-  "54c18ac53eeff60f",
-  "3fe91f4098e9cc40",
-  "dcea1120ce085ee9",
-  "fcbc0c80acfd6f67",
-  "e8d831e90c0eaac2",
-  "5b91afa6ffdb7470",
-  "50a8093f572a6a4b",
   "c72fece109cf9ff0",
   "2af1c364c8017d1a",
   "636286a87616f370",
@@ -2999,7 +2981,25 @@
   "f03a5ee5520c9905",
   "6fec53d80f2a0f88",
   "786c8d6e2145cdc8",
-  "17e8fb1dd28a2cb8"
+  "17e8fb1dd28a2cb8",
+  "c257f7211df404f6",
+  "fb6da3cc63955667",
+  "11e15402c0fccd23",
+  "36c48c5358559e98",
+  "e3e9915adba508c2",
+  "8e845e95df496f7f",
+  "8c9dd9add87160e9",
+  "eb02807c8c226c6a",
+  "2dc8cd9640914c0a",
+  "fafa3f829beab2ac",
+  "2aa40121c38796c9",
+  "35bea6827dadb7da",
+  "49a452f6757bebeb",
+  "a27afa8eca00f734",
+  "9b0d51e204e93643",
+  "de7ec18913987932",
+  "05cc9722aa44f46b",
+  "7b669c2db2cf4e44"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3307,7 +3307,8 @@
   "FUTURES:2026-12-18:3",
   "SMCI:SELL:2026-12-18:Consider trimming",
   "ARM:EXTMOVE:Pre-market:2026-12-18:-1",
-  "SMCI:EXTMOVE:Pre-market:2026-12-18:-1"
+  "SMCI:EXTMOVE:Pre-market:2026-12-18:-1",
+  "NVDA:SELL:2026-12-18:Consider trimming"
  ],
  "first_run": false
 }
