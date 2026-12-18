@@ -1,11 +1,5 @@
 {
  "seen_news": [
-  "b3ae3e7540ee4594",
-  "f0a1a3d766271083",
-  "69ff36f0ed2d163b",
-  "58fc8dc548c478e4",
-  "7f236afdea85af0e",
-  "faf304389f7bbe66",
   "cabd6104c15d7c6f",
   "1b06d97af343db15",
   "e1990e3fef3979b8",
@@ -2999,7 +2993,13 @@
   "551ee00e40bea02f",
   "45c1f4f4f2e4f531",
   "15dcf5b7118f4b51",
-  "c01183c0f6f62804"
+  "c01183c0f6f62804",
+  "032b274db64f22bf",
+  "42e1cc13d77f7458",
+  "347d764e19898cac",
+  "9d6e8983a183eb43",
+  "f81f5c1ff57570c1",
+  "6a5f9727c4a80770"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3298,7 +3298,10 @@
   "AMD:EXTMOVE:After-hours:2026-12-17:-1",
   "ARM:EXTMOVE:After-hours:2026-12-17:-1",
   "NBIS:EXTMOVE:After-hours:2026-12-17:-1",
-  "SMCI:EXTMOVE:After-hours:2026-12-17:-1"
+  "SMCI:EXTMOVE:After-hours:2026-12-17:-1",
+  "AMZN:EXT_ABOVE_RESISTANCE:2026-12-17",
+  "VST:EXT_ABOVE_RESISTANCE:2026-12-17",
+  "AVGO:EXT_ABOVE_RESISTANCE:2026-12-17"
  ],
  "first_run": false
 }
