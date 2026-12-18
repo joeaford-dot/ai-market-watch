@@ -1,17 +1,5 @@
 {
  "seen_news": [
-  "f05c51722bea4d68",
-  "123494eee96752db",
-  "c680988b4b5e27f2",
-  "2f33458a7367d854",
-  "b064c7e2f1ac6441",
-  "830593368c35bd0e",
-  "38ec138496158e4c",
-  "8dd14e3107a235da",
-  "ecc573ad10ef71df",
-  "dddb24239c75de94",
-  "43355186d07aa184",
-  "74bd6177bf3fedc7",
   "8660a32ad19f7326",
   "c6f3c1049d7b0f59",
   "383c7150c086a3d5",
@@ -2999,7 +2987,19 @@
   "2581aa47f5d1182e",
   "29e622cdd8f01173",
   "09cd25733ac59ff7",
-  "3fbf20e0371dc409"
+  "3fbf20e0371dc409",
+  "1df27f3776e3f5d3",
+  "a9f3b16051014281",
+  "1b4827d028108290",
+  "fed54e64dd2dab7b",
+  "cfc957f982818921",
+  "b670efe9e805007e",
+  "669d5f55a37e9e26",
+  "f035958d0c6a4898",
+  "f03a5ee5520c9905",
+  "6fec53d80f2a0f88",
+  "786c8d6e2145cdc8",
+  "17e8fb1dd28a2cb8"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3304,7 +3304,10 @@
   "AVGO:EXT_ABOVE_RESISTANCE:2026-12-17",
   "FUTURES:2026-12-17:3",
   "NVDA:SELL:2026-12-18:Sell / reduce",
-  "FUTURES:2026-12-18:3"
+  "FUTURES:2026-12-18:3",
+  "SMCI:SELL:2026-12-18:Consider trimming",
+  "ARM:EXTMOVE:Pre-market:2026-12-18:-1",
+  "SMCI:EXTMOVE:Pre-market:2026-12-18:-1"
  ],
  "first_run": false
 }
