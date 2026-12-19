@@ -1,12 +1,5 @@
 {
  "seen_news": [
-  "fc41957408f53e37",
-  "69053bcb11a0e7ff",
-  "a9e04d33474c89bc",
-  "3d07a5208df462f1",
-  "0203253c4c5e13c6",
-  "774a81b222e5897e",
-  "349a9b98bd8ff5e8",
   "8fc8e82474f8e316",
   "cdfd140d956bd1bc",
   "5629b25b7c86375b",
@@ -2999,7 +2992,14 @@
   "7e8ea4c26166dadd",
   "11c7bef5e48eb3a6",
   "736c21037196982e",
-  "6df1ccc34116878e"
+  "6df1ccc34116878e",
+  "fa4ac074a68978ce",
+  "50dabbad6728c45d",
+  "544db25cbbb3ddbe",
+  "f540d0a4dca4dbea",
+  "58e6a6dfb7673fd3",
+  "756a13f4a7e935f3",
+  "ebe824ff2945a55f"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3317,7 +3317,8 @@
   "SMCI:BREAKOUT:2026-12-18",
   "FUTURES:2026-12-18:2",
   "SMCI:EXT_ABOVE_RESISTANCE:2026-12-18",
-  "VST:EXT_ABOVE_RESISTANCE:2026-12-18"
+  "VST:EXT_ABOVE_RESISTANCE:2026-12-18",
+  "NVDA:SELL:2026-12-19:Consider trimming"
  ],
  "first_run": false
 }
