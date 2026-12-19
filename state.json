@@ -1,8 +1,5 @@
 {
  "seen_news": [
-  "868dbd7fef2bf6c4",
-  "475fa2e28cf0dc28",
-  "97371ec83265c998",
   "0b3d63bbab59d4b1",
   "ab539718da33500a",
   "c4d2b06dcd966ff2",
@@ -2999,7 +2996,10 @@
   "f9bb3f6fe2709067",
   "9db2103981078f9b",
   "c6c459f8d4f6d67a",
-  "ccc8a551569d3aa6"
+  "ccc8a551569d3aa6",
+  "69ac0ca444da6084",
+  "239fcf2411839f7c",
+  "b1730ef0f2a1d726"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
