@@ -1,21 +1,5 @@
 {
  "seen_news": [
-  "636388c8f395d079",
-  "f1ea53d0aec971b7",
-  "a02da01f74a18933",
-  "31c2f7b93722892f",
-  "7482639e20dd512e",
-  "43f05a54f5dc7c9e",
-  "1cd5c005a0dbe86d",
-  "57c1a1cbd70c05d3",
-  "1d3d212ebd5fe6ae",
-  "1f026d89f9af0cf1",
-  "18821f3619e2025f",
-  "e284a5193b812d6f",
-  "d8edbf69e380d01e",
-  "145d639cc4a08cb1",
-  "721ce4566f76a698",
-  "2b6bffc85b62bdfa",
   "4f324da620c1061f",
   "b49c4426ab2b98ed",
   "eaffc09f2b74ee7b",
@@ -2999,7 +2983,23 @@
   "b7498a72d9ac7268",
   "d5c8b641993ae044",
   "bedfca506f90d5d5",
-  "bf19194f3807cc60"
+  "bf19194f3807cc60",
+  "d34de506d0136fcb",
+  "d73059b0fd1b709a",
+  "bb7083117bdaa96a",
+  "74c6251efc04b1de",
+  "dfa3b9576ba12bb9",
+  "b1b4cd76b601f522",
+  "d33c9a8e0e0a6832",
+  "5c97cac2fc279259",
+  "e4ff32ed1118edef",
+  "b2874c557c808df0",
+  "0d0d3bc1fbd3cc05",
+  "aae7e9b6669f17f5",
+  "58657e57d49d2b95",
+  "174f24222ed048d9",
+  "5dd1fe9e92b7911f",
+  "3a04fc4258fdf59a"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3340,7 +3340,10 @@
   "SMCI:NEAR_RESISTANCE:2026-12-21",
   "VST:BREAKOUT:2026-12-21",
   "SMCI:BREAKOUT:2026-12-21",
-  "NBIS:SELL:2026-12-21:Sell / reduce"
+  "NBIS:SELL:2026-12-21:Sell / reduce",
+  "VST:EXT_BELOW_SUPPORT:2026-12-21",
+  "AVGO:NEAR_RESISTANCE:2026-12-21",
+  "NBIS:SELL:2026-12-21:Consider trimming"
  ],
  "first_run": false
 }
