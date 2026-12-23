@@ -1,16 +1,5 @@
 {
  "seen_news": [
-  "3104d2ac0306b11c",
-  "55f4407ba5b22f41",
-  "e7190679842687ed",
-  "5298bf9c314853a5",
-  "5ebd80df49f01178",
-  "2a3fd0cd01f66356",
-  "99157671f703a721",
-  "de55369ed003d47b",
-  "e70160577ab3f6d4",
-  "9d2d8fdede288667",
-  "b55202d1ceba40b8",
   "1483660aa8ebf78c",
   "0c9e2504a075a318",
   "649d957b1c7315f0",
@@ -2999,7 +2988,18 @@
   "e62a55f98074caba",
   "e3b404e12cea4c21",
   "d192075b647125db",
-  "88dc84fdb46fa30e"
+  "88dc84fdb46fa30e",
+  "657735096811dcbb",
+  "36466bb1290c9ae6",
+  "29c6b2b4a3ebb1e7",
+  "c08a58bf01f52d77",
+  "2cde4d2766ae72cb",
+  "4cb6eafb630e799c",
+  "2bfd5a2b4c3a498b",
+  "579afbb4cf8a2404",
+  "cb4c523dd9d52eb0",
+  "19c4cb6767334901",
+  "5f631936d5279c46"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3370,7 +3370,8 @@
   "MSFT:SELL:2026-12-22:Consider trimming",
   "AMZN:NEAR_RESISTANCE:2026-12-22",
   "AVGO:SELL:2026-12-22:Consider trimming",
-  "VST:EXT_ABOVE_RESISTANCE:2026-12-22"
+  "VST:EXT_ABOVE_RESISTANCE:2026-12-22",
+  "FUTURES:2026-12-22:-1"
  ],
  "first_run": false
 }
