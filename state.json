@@ -1,18 +1,5 @@
 {
  "seen_news": [
-  "c47157f9dc96b323",
-  "8ca704609be9df31",
-  "f9e80381dce68dea",
-  "1ab3efdcfd6220e4",
-  "355a6960ae18327d",
-  "5a32eaec9124ff47",
-  "fe8338d3f543f856",
-  "17853ce6e3a1dc56",
-  "729819031e7ce818",
-  "f344b1d533b7bcc9",
-  "64116145a2b17459",
-  "7c88d6263673c7dc",
-  "61cb0eec67c83f81",
   "818df16eaa76d5ca",
   "16aad017a4444828",
   "ecaceef677e10e67",
@@ -2999,7 +2986,20 @@
   "9249a096ea450006",
   "eb26704323c06de1",
   "9c3d9afb9e0c29a7",
-  "84f8b4ebfd853cde"
+  "84f8b4ebfd853cde",
+  "643a54619963df66",
+  "2fbd51f885fee16f",
+  "5a5f708cfcfd5e79",
+  "790bab00a78ad719",
+  "d1f8fa0c24d70ef2",
+  "b68d88cd74635eef",
+  "958eb577046e6149",
+  "59c25821341db4e3",
+  "cbb5c5959ae612e0",
+  "1a3762d7604a8b9c",
+  "92a51511fd96536e",
+  "98d5b0ca5b9cf205",
+  "1e7a31106e006d19"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3374,7 +3374,8 @@
   "FUTURES:2026-12-22:-1",
   "NVDA:SELL:2026-12-23:Consider trimming",
   "NVDA:SELL:2026-12-23:Sell / reduce",
-  "AMD:EXT_BELOW_SUPPORT:2026-12-23"
+  "AMD:EXT_BELOW_SUPPORT:2026-12-23",
+  "VST:EXT_BELOW_SUPPORT:2026-12-23"
  ],
  "first_run": false
 }
