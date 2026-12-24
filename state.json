@@ -1,15 +1,5 @@
 {
  "seen_news": [
-  "7a350643caa384d5",
-  "a32f7ab59a9fc835",
-  "e283899bd0d026be",
-  "5084795bfa0b4611",
-  "30ec4747cf9e38c6",
-  "b6805b9e93f62646",
-  "551b80c6eaaca627",
-  "847b3d1d9cc474a8",
-  "8dc3448c7978649c",
-  "a97e9fdae7522640",
   "3a0644e9c55d1440",
   "6b335b404080b36a",
   "71f6848716897b3e",
@@ -2999,7 +2989,17 @@
   "e69ac61e76e06871",
   "6cdeb0de46ee60b4",
   "d796fa320949de74",
-  "b030cb7a261b5c89"
+  "b030cb7a261b5c89",
+  "b4d2bf6fc1aefdb8",
+  "af0c66e361390ce9",
+  "01025c541636f8ce",
+  "e7caa1f19566f1fb",
+  "ac3c3ac2a7329168",
+  "cc5f523a7a0cb2fa",
+  "176d59bd409de304",
+  "ad352c701ccd28b7",
+  "235789dbe8b7c40e",
+  "66aa04732801b155"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3391,7 +3391,9 @@
   "FUTURES:2026-12-23:1",
   "AMD:SELL:2026-12-23:Sell / reduce",
   "SMCI:EXT_ABOVE_RESISTANCE:2026-12-23",
-  "AMD:SELL:2026-12-23:Consider trimming"
+  "AMD:SELL:2026-12-23:Consider trimming",
+  "AMD:SELL:2026-12-24:Consider trimming",
+  "SMCI:SELL:2026-12-24:Consider trimming"
  ],
  "first_run": false
 }
