@@ -3,7 +3,7 @@
  "weights": {
   "BUY_ZONE": 1.06,
   "DIP_BUY": 1.15,
-  "NEWS": 1.07,
+  "NEWS": 1.01,
   "SELL:regulator / legal probe": 1.15,
   "SELL_WEAK_MKT_RALLY": 1.62,
   "TRIM:regulator / legal probe": 0.59
