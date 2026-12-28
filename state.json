@@ -1,24 +1,5 @@
 {
  "seen_news": [
-  "6f0b67c8cd4a3826",
-  "aee206e95a190cf5",
-  "b4034eceb660a8f4",
-  "6f75670683280c94",
-  "98e522d162fcab41",
-  "dfb2b63596ced7a6",
-  "9981ad3ca1ef1845",
-  "0359f41367e0617f",
-  "5fccd07c5c967250",
-  "46afce4426e12103",
-  "b5a0970d02ff5cb8",
-  "7e5d760957d8c4fe",
-  "110f0237cb857fdf",
-  "1bdfa8b377d81bab",
-  "0244c43f630b5250",
-  "3a1157bbc57f201d",
-  "c28080dbf5810cd1",
-  "9ebc8965ed44b292",
-  "cdd14f2db1ad4c2f",
   "d09f3c91ac67bb9f",
   "fdc1a616c7d248bd",
   "9171d96ae217d6e9",
@@ -2999,7 +2980,26 @@
   "047441fe518e4180",
   "f921fba500d14fdd",
   "b4b32e7017af7fdc",
-  "09cf03cb507d031d"
+  "09cf03cb507d031d",
+  "fe4887ba10dad06a",
+  "4f88ff1d7197011c",
+  "0e7b9799167fad3a",
+  "f3134c80a7b1e08f",
+  "28067a9143fea79e",
+  "9f9054f7835f89c4",
+  "4f53430c4273db2f",
+  "0ca63bb6ca040f98",
+  "623e6f750d53cf0f",
+  "1ab4a7ed04bd511f",
+  "b52e560395c09685",
+  "c8d35f9448731a28",
+  "efee572aa8c2affb",
+  "954e883a625a7f8a",
+  "4873a662e1a44c6f",
+  "d6be07faea341bba",
+  "e40cb3c05ffb18c1",
+  "7cce6df63ec4bb32",
+  "ebcd96621700f769"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3412,7 +3412,9 @@
   "ORCL:EXTMOVE:Pre-market:2026-12-28:-1",
   "NVDA:EXTMOVE:Pre-market:2026-12-28:-1",
   "ARM:EXTMOVE:Pre-market:2026-12-28:-1",
-  "NBIS:EXTMOVE:Pre-market:2026-12-28:-1"
+  "NBIS:EXTMOVE:Pre-market:2026-12-28:-1",
+  "NVDA:SELL:2026-12-28:Sell / reduce",
+  "SMCI:EXTMOVE:Pre-market:2026-12-28:-1"
  ],
  "first_run": false
 }
