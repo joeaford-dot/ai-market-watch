@@ -1,20 +1,5 @@
 {
  "seen_news": [
-  "1759026555719330",
-  "30abc909dda57a32",
-  "b08d4c263b1fcc37",
-  "826429b7e3588f7a",
-  "da374345f32981db",
-  "df13fee0b60e2887",
-  "12048919b747b4da",
-  "c5312a1fe32dcd19",
-  "9286db4cfd26646f",
-  "774ffccf0187fb43",
-  "2122b9e8c2381915",
-  "29bed8ed8febb04b",
-  "d1b2d08bd79831e2",
-  "d246cd5b96f3c58f",
-  "43b22aaf16d7e358",
   "a05e722745ec9dd3",
   "9d8ed2f8f38107cd",
   "a6506e60e80b9e74",
@@ -2999,7 +2984,22 @@
   "25d0c7a29320bc73",
   "c20bb87980b0a1e7",
   "820186eebe329c82",
-  "9493b672159c8792"
+  "9493b672159c8792",
+  "7f0efe11c4eba730",
+  "b68893a4d2ab4a08",
+  "597088b6b7a9f121",
+  "3d906954eebb4bd1",
+  "944c858467cfa0a3",
+  "149c4369b245ce86",
+  "e95d4be55d47e24b",
+  "02a12eb1ac501415",
+  "de457815a5435672",
+  "6dd0bebd5c0089e1",
+  "6ea711c672d25151",
+  "7ee22d99396ec9a4",
+  "8db5f6b7ded10a0e",
+  "7263dfbdd9470ba8",
+  "530a1e648e8022fa"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3401,7 +3401,8 @@
   "AMD:NEAR_RESISTANCE:2026-12-24",
   "VST:EXT_ABOVE_RESISTANCE:2026-12-24",
   "NVDA:SELL:2026-12-25:Consider trimming",
-  "AMZN:SELL:2026-12-27:Consider trimming"
+  "AMZN:SELL:2026-12-27:Consider trimming",
+  "NVDA:SELL:2026-12-27:Consider trimming"
  ],
  "first_run": false
 }
