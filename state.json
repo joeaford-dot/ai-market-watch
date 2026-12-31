@@ -1,16 +1,5 @@
 {
  "seen_news": [
-  "f411d4788ff1e5d7",
-  "b718af6507ddc3dc",
-  "f3d27ca3a8211f0a",
-  "43e1c3e0cd5467df",
-  "7c56ed04d320f176",
-  "54caec1c9bd45153",
-  "8df3db3fc17450e4",
-  "5cc0b45df35e6ad3",
-  "234eccd19fb2e513",
-  "23b563aee85f1fb9",
-  "b8e2617c764a61d1",
   "7ed6c8ddc7800862",
   "439c20f8b5b97e95",
   "0eb50955f6b501d2",
@@ -2999,7 +2988,18 @@
   "8bbefc6c937b76dc",
   "3a5dd76a8f48735b",
   "4c863abc651ecdab",
-  "fc957a5f59b03558"
+  "fc957a5f59b03558",
+  "6ffffdbe75656c59",
+  "65937585fc377c69",
+  "13f422ccf758fd29",
+  "9e3a6299c6345054",
+  "1ecf716549218989",
+  "e187e7fb3d3bc55a",
+  "ab7c2fe678c43555",
+  "56c874a9fd940ddf",
+  "40f116fe1c351170",
+  "f238432a0c403103",
+  "d7c931f6fbef6b18"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
