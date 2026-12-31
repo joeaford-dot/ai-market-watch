@@ -1,10 +1,5 @@
 {
  "seen_news": [
-  "3fa4413333bef33d",
-  "7ed277ec7c04dc80",
-  "6354ab1d391f2d45",
-  "4bd4aabdb5a02e53",
-  "9c887e253dcf94a4",
   "66608e8a4c93627a",
   "1b0aee7ec2b9db59",
   "f23ddadee451db3b",
@@ -2999,7 +2994,12 @@
   "e0b4f4bb48e6fcc7",
   "f4dea5fff7b6addb",
   "3002dc7c68539065",
-  "e60eceb883847964"
+  "e60eceb883847964",
+  "a5d94e2c21b88529",
+  "1c7bd337fd42b860",
+  "f89778a8984e807a",
+  "f0568406292a7bca",
+  "e5a9532541cf6875"
  ],
  "sent_signals": [
   "META:BREAKOUT:2026-12-01",
@@ -3457,7 +3457,8 @@
   "NVDA:SELL:2026-12-31:Sell / reduce",
   "AMZN:PULLBACK_20MA_WEAKMKT:2026-12-31",
   "SMCI:SELL:2026-12-31:Sell / reduce",
-  "FUTURES:2026-12-31:-1"
+  "FUTURES:2026-12-31:-1",
+  "SMCI:EXT_BELOW_SUPPORT:2026-12-31"
  ],
  "first_run": false
 }
